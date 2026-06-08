@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+streamlit
+httpx
+langchain
+langchain-elasticsearch
+pydantic
+python-dotenv
+pdfminer.six
